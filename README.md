@@ -46,4 +46,4 @@ Practical AI with LLMs, prompt engineering, and AI applied to software products.
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jose_Blanco_Ramirez-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/joseblancoramirez)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jose_Blanco_Ramirez-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/joseblancoramirez)
